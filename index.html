@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animated Todo App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="todocontainer">
+        <h1 class="title">✨ Todo App</h1>
+
+        <form>
+            <input id="todoinput" type="text" placeholder="Enter your task...">
+            <button id="todobtn" onclick="addtodo(event)">➕ Add</button>
+        </form>
+
+        <ul id="todolist"></ul>
+    </div>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+</body>
+</html>

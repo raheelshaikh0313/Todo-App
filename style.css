@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d976c, #93f9b9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todocontainer{
+    width: 420px;
+    background: linear-gradient(180deg, #ffffff, #eafff5);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform: translateY(20px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+.title{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #0f5132;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform: translateY(0);}
+    50%{transform: translateY(-6px);}
+}
+
+form{
+    display: flex;
+    gap: 8px;
+}
+
+#todoinput{
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+#todobtn{
+    padding: 10px 16px;
+    background: linear-gradient(135deg, #11998e, #38ef7d);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#todobtn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#todolist{
+    list-style: none;
+    margin-top: 20px;
+}
+#todolist li{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: linear-gradient(135deg, #fdfbfb, #ebedee);
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 12px;
+    animation: slideIn 0.4s ease;
+}
+
+@keyframes slideIn{
+    from{opacity:0; transform: translateX(-20px);}
+    to{opacity:1; transform: translateX(0);}
+}
+
+#todolist li span{
+    flex: 1;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.icon-btn{
+    border: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.delete{
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+}
+
+.update{
+    background: linear-gradient(135deg, #36d1dc, #5b86e5);
+}
+@media (max-width: 600px){
+
+    body{
+        padding: 15px;
+    }
+
+    .todocontainer{
+        width: 100%;
+        padding: 18px;
+        border-radius: 12px;
+    }
+
+    .title{
+        font-size: 26px;
+    }
+
+    form{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #todoinput{
+        width: 100%;
+        font-size: 15px;
+    }
+
+    #todobtn{
+        width: 100%;
+        font-size: 16px;
+    }
+
+    #todolist li{
+        padding: 10px;
+        gap: 8px;
+    }
+
+    #todolist li span{
+        font-size: 15px;
+        word-break: break-word;
+    }
+
+    .btn-group{
+        gap: 6px;
+    }
+
+    .icon-btn{
+        padding: 6px 8px;
+        font-size: 14px;
+    }
+}
